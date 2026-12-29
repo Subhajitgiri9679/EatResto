@@ -1,0 +1,530 @@
+[
+  {
+    "name": "Stack House",
+    "category": "Burgers",
+    "cuisine": "American",
+    "rating": 4.8,
+    "minutes": 20,
+    "emoji": "🍔",
+    "dishes": [
+      {
+        "name": "Double smash burger",
+        "price": 249
+      },
+      {
+        "name": "Crispy chicken burger",
+        "price": 199
+      },
+      {
+        "name": "Paneer melt",
+        "price": 169
+      }
+    ]
+  },
+  {
+    "name": "Pizza District",
+    "category": "Pizza",
+    "cuisine": "Italian",
+    "rating": 4.7,
+    "minutes": 25,
+    "emoji": "🍕",
+    "dishes": [
+      {
+        "name": "Pepperoni pizza",
+        "price": 349
+      },
+      {
+        "name": "Margherita",
+        "price": 249
+      },
+      {
+        "name": "Garden veggie pizza",
+        "price": 299
+      }
+    ]
+  },
+  {
+    "name": "Dim Sum Club",
+    "category": "Dumplings",
+    "cuisine": "Cantonese",
+    "rating": 4.9,
+    "minutes": 30,
+    "emoji": "🥟",
+    "dishes": [
+      {
+        "name": "Chicken dumplings",
+        "price": 189
+      },
+      {
+        "name": "Prawn har gow",
+        "price": 259
+      },
+      {
+        "name": "Mushroom dumplings",
+        "price": 159
+      }
+    ]
+  },
+  {
+    "name": "Clay Oven",
+    "category": "Indian",
+    "cuisine": "North Indian",
+    "rating": 4.6,
+    "minutes": 35,
+    "emoji": "🍛",
+    "dishes": [
+      {
+        "name": "Butter chicken",
+        "price": 299
+      },
+      {
+        "name": "Paneer makhani",
+        "price": 259
+      },
+      {
+        "name": "Dal makhani",
+        "price": 219
+      }
+    ]
+  },
+  {
+    "name": "Nori Bar",
+    "category": "Sushi",
+    "cuisine": "Japanese",
+    "rating": 4.8,
+    "minutes": 40,
+    "emoji": "🍣",
+    "dishes": [
+      {
+        "name": "Salmon rolls",
+        "price": 449
+      },
+      {
+        "name": "Prawn tempura rolls",
+        "price": 399
+      },
+      {
+        "name": "Avocado maki",
+        "price": 299
+      }
+    ]
+  },
+  {
+    "name": "Wok Street",
+    "category": "Noodles",
+    "cuisine": "Chinese",
+    "rating": 4.5,
+    "minutes": 15,
+    "emoji": "🍜",
+    "dishes": [
+      {
+        "name": "Hakka noodles",
+        "price": 179
+      },
+      {
+        "name": "Chilli garlic noodles",
+        "price": 159
+      },
+      {
+        "name": "Chicken chow mein",
+        "price": 199
+      }
+    ]
+  },
+  {
+    "name": "Dum & Spice",
+    "category": "Biryani",
+    "cuisine": "Mughlai",
+    "rating": 4.9,
+    "minutes": 25,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Kolkata chicken biryani",
+        "price": 249
+      },
+      {
+        "name": "Mutton biryani",
+        "price": 339
+      },
+      {
+        "name": "Egg biryani",
+        "price": 179
+      }
+    ]
+  },
+  {
+    "name": "Cocoa Lane",
+    "category": "Desserts",
+    "cuisine": "Bakery",
+    "rating": 4.7,
+    "minutes": 18,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Chocolate truffle cake",
+        "price": 199
+      },
+      {
+        "name": "Fudge brownie",
+        "price": 149
+      },
+      {
+        "name": "Chocolate pastry",
+        "price": 119
+      }
+    ]
+  },
+  {
+    "name": "Dosa Darbar",
+    "category": "South Indian",
+    "cuisine": "Tamil",
+    "rating": 4.7,
+    "minutes": 20,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Masala dosa",
+        "price": 119
+      },
+      {
+        "name": "Mysore masala dosa",
+        "price": 149
+      },
+      {
+        "name": "Onion uttapam",
+        "price": 129
+      }
+    ]
+  },
+  {
+    "name": "Charcoal Adda",
+    "category": "Kebabs",
+    "cuisine": "Tandoori",
+    "rating": 4.6,
+    "minutes": 25,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Chicken tikka",
+        "price": 249
+      },
+      {
+        "name": "Paneer tikka",
+        "price": 219
+      },
+      {
+        "name": "Seekh kebab",
+        "price": 269
+      }
+    ]
+  },
+  {
+    "name": "Scoop Society",
+    "category": "Ice cream",
+    "cuisine": "Desserts",
+    "rating": 4.8,
+    "minutes": 15,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Strawberry ice cream",
+        "price": 99
+      },
+      {
+        "name": "Belgian chocolate scoop",
+        "price": 119
+      },
+      {
+        "name": "Mango kulfi",
+        "price": 89
+      }
+    ]
+  },
+  {
+    "name": "Idli House",
+    "category": "South Indian",
+    "cuisine": "Breakfast",
+    "rating": 4.5,
+    "minutes": 18,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Idli sambar",
+        "price": 79
+      },
+      {
+        "name": "Ghee podi idli",
+        "price": 99
+      },
+      {
+        "name": "Medu vada",
+        "price": 89
+      }
+    ]
+  },
+  {
+    "name": "Park Street Rolls",
+    "category": "Rolls",
+    "cuisine": "Kolkata street food",
+    "rating": 4.8,
+    "minutes": 20,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Chicken kathi roll",
+        "price": 129
+      },
+      {
+        "name": "Double egg roll",
+        "price": 99
+      },
+      {
+        "name": "Paneer roll",
+        "price": 119
+      }
+    ]
+  },
+  {
+    "name": "Chole Chowk",
+    "category": "Indian",
+    "cuisine": "Punjabi",
+    "rating": 4.5,
+    "minutes": 25,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Chole bhature",
+        "price": 139
+      },
+      {
+        "name": "Amritsari kulcha",
+        "price": 159
+      },
+      {
+        "name": "Rajma chawal",
+        "price": 149
+      }
+    ]
+  },
+  {
+    "name": "Golden Crunch",
+    "category": "Fried chicken",
+    "cuisine": "American",
+    "rating": 4.4,
+    "minutes": 22,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Crispy chicken bucket",
+        "price": 339
+      },
+      {
+        "name": "Hot wings",
+        "price": 189
+      },
+      {
+        "name": "Popcorn chicken",
+        "price": 139
+      }
+    ]
+  },
+  {
+    "name": "Lassi Lane",
+    "category": "Drinks",
+    "cuisine": "Juices & shakes",
+    "rating": 4.6,
+    "minutes": 15,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Mango lassi",
+        "price": 99
+      },
+      {
+        "name": "Rose lassi",
+        "price": 89
+      },
+      {
+        "name": "Cold coffee",
+        "price": 119
+      }
+    ]
+  },
+  {
+    "name": "Basil & Brick",
+    "category": "Pizza",
+    "cuisine": "Italian",
+    "rating": 4.9,
+    "minutes": 30,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Margherita pizza",
+        "price": 229
+      },
+      {
+        "name": "Four cheese pizza",
+        "price": 329
+      },
+      {
+        "name": "Pesto pizza",
+        "price": 299
+      }
+    ]
+  },
+  {
+    "name": "Bun Theory",
+    "category": "Burgers",
+    "cuisine": "American",
+    "rating": 4.6,
+    "minutes": 18,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Spicy chicken burger",
+        "price": 169
+      },
+      {
+        "name": "Aloo tikki burger",
+        "price": 99
+      },
+      {
+        "name": "Smoky BBQ burger",
+        "price": 219
+      }
+    ]
+  },
+  {
+    "name": "Bengal Bhoj",
+    "category": "Bengali",
+    "cuisine": "Fish & rice",
+    "rating": 4.8,
+    "minutes": 30,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Mustard fish curry",
+        "price": 239
+      },
+      {
+        "name": "Prawn malai curry",
+        "price": 319
+      },
+      {
+        "name": "Bengali fish thali",
+        "price": 279
+      }
+    ]
+  },
+  {
+    "name": "Handi Express",
+    "category": "Biryani",
+    "cuisine": "Hyderabadi",
+    "rating": 4.6,
+    "minutes": 22,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Chicken dum biryani",
+        "price": 199
+      },
+      {
+        "name": "Paneer biryani",
+        "price": 179
+      },
+      {
+        "name": "Mutton dum biryani",
+        "price": 299
+      }
+    ]
+  },
+  {
+    "name": "Momo Junction",
+    "category": "Dumplings",
+    "cuisine": "Tibetan",
+    "rating": 4.7,
+    "minutes": 20,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Tandoori momos",
+        "price": 159
+      },
+      {
+        "name": "Steamed veg momos",
+        "price": 99
+      },
+      {
+        "name": "Fried chicken momos",
+        "price": 139
+      }
+    ]
+  },
+  {
+    "name": "Pasta Piazza",
+    "category": "Pasta",
+    "cuisine": "Italian",
+    "rating": 4.5,
+    "minutes": 25,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Penne arrabbiata",
+        "price": 199
+      },
+      {
+        "name": "Alfredo pasta",
+        "price": 229
+      },
+      {
+        "name": "Spaghetti aglio e olio",
+        "price": 219
+      }
+    ]
+  },
+  {
+    "name": "Waffle Window",
+    "category": "Desserts",
+    "cuisine": "Waffles",
+    "rating": 4.8,
+    "minutes": 18,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Strawberry waffle",
+        "price": 159
+      },
+      {
+        "name": "Dark chocolate waffle",
+        "price": 139
+      },
+      {
+        "name": "Banana caramel waffle",
+        "price": 149
+      }
+    ]
+  },
+  {
+    "name": "Green Fork",
+    "category": "Salads",
+    "cuisine": "Healthy bowls",
+    "rating": 4.7,
+    "minutes": 25,
+    "emoji": "",
+    "dishes": [
+      {
+        "name": "Avocado salad",
+        "price": 239
+      },
+      {
+        "name": "Grilled chicken bowl",
+        "price": 269
+      },
+      {
+        "name": "Quinoa salad",
+        "price": 199
+      }
+    ]
+  }
+]

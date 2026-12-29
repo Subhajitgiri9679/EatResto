@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Eat Resto • Food delivery</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="design.css" />
+    <link rel="icon" href="logo.svg" />
+  </head>
+  <body>
+    <link rel="stylesheet" href="login.css" />
+    <section
+      hidden
+      role="dialog"
+      aria-modal="true"
+      id="login"
+      aria-label="Eat Resto login"
+    >
+      <article>
+        <div class="art">
+          <img src="logo.svg" alt="Eat Resto" /><button
+            class="closeLogin"
+            aria-label="Close login"
+            onclick="closeLogin()"
+          >
+            ×
+          </button>
+        </div>
+        <form id="loginForm">
+          <h1 id="loginTitle">Log in</h1>
+          <p id="destination">Choose where to receive your one-time code.</p>
+          <div id="contactStep">
+            <div class="chips">
+              <button type="button" id="emailTab" class="chosen">Email</button>
+              <button type="button" id="smsTab">Phone</button>
+            </div>
+            <label for="contact">Email address</label>
+            <input
+              id="contact"
+              type="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              maxlength="254"
+              required
+            />
+          </div>
+          <div id="codeStep" hidden>
+            <label for="otp">6-digit code</label>
+            <input
+              id="otp"
+              inputmode="numeric"
+              autocomplete="one-time-code"
+              pattern="[0-9]{6}"
+              maxlength="6"
+              placeholder="000000"
+              disabled
+              required
+            />
+          </div>
+          <p id="loginError" role="alert"></p>
+          <button class="pill wide" id="loginSubmit" disabled>Send OTP</button>
+          <div id="otpActions" class="row between" hidden>
+            <button type="button" id="editContact" class="link">
+              Change details
+            </button>
+            <button type="button" id="resend" class="link">Resend OTP</button>
+          </div>
+          <p class="hint" id="loginHint" aria-live="polite">
+            Checking sign-in options…
+          </p>
+        </form>
+      </article>
+    </section>
+    <script src="login.js"></script>
+    <header></header>
+    <main></main>
+    <footer></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
